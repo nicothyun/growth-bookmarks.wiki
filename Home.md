@@ -1,6 +1,6 @@
 ## Guides
 * [Definitive Guide to Growth Hacking ](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCsQFjAAahUKEwjlipyp3-3GAhWEOD4KHbQLBRg&url=http%3A%2F%2Fwww.quicksprout.com%2Fthe-definitive-guide-to-growth-hacking%2F&ei=CQevVaXiN4Tx-AG0l5TAAQ&usg=AFQjCNH9K6hR61DEj6wj4WmhEx32RUPDpQ&bvm=bv.98197061,d.cWw)
-* 
+
 
 ### Tools of the trade 
 
@@ -9,9 +9,24 @@
  * [Designinspiration] (http://designspiration.net/)`
  * [Unplash] (https://unsplash.com/) for free stock images` 
 
-CMS Platforms
-1. Squarespace uses [Less](http://lesscss.org/)
-2. 
+* CMS Platforms
+ * Squarespace uses [Less](http://lesscss.org/) 
+ * Useful [SS code snippets] (http://www.muno.space/code-snippets/) - [Rotating Customer Testimonials] (http://www.muno.space/code-snippets/rotating-testimonials) 
 
+###Acquisition
+* Outreach 
+ * [ContentMarketer.io] (https://medium.com/@skylarrnewman/a-blessing-from-the-content-gods-contentmarketer-io-5bf5d8af9fd9)
+
+###Activation 
+* Social
+ * [Twitter Cards](https://dev.twitter.com/cards/overview)`
+
+###Behavioural
+* Lead nurturing 
+ * [Qualified Lead gen](http://www.brightbull.co.uk/b2b-marketing-needs/qualified-lead-generation)
+ * Create compelling content for buyers or leads on each stage of the funnel 
+
+###Retention
+* 
 
 
