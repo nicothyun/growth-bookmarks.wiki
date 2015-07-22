@@ -5,11 +5,11 @@
 ### Tools of the trade 
 
 * Design Aesthetics / Design Resources
-*   [Typewolf](http://www.typewolf.com/)
-[Designinspiration] (http://designspiration.net/)
-[Unplash] (https://unsplash.com/) for free stock images 
+ *    [Typewolf](http://www.typewolf.com/)`
+ * [Designinspiration] (http://designspiration.net/)`
+ * [Unplash] (https://unsplash.com/) for free stock images` 
 
-# CMS Platforms
+CMS Platforms
 1. Squarespace uses [Less](http://lesscss.org/)
 2. 
 
