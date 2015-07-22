@@ -7,7 +7,7 @@
 * Design Aesthetics / Design Resources
  *    [Typewolf](http://www.typewolf.com/)`
  * [Designinspiration] (http://designspiration.net/)`
- * [Unplash] (https://unsplash.com/) for free stock images` 
+ * [Unsplash] (https://unsplash.com/) for free stock images` 
 
 * CMS Platforms
  * Squarespace uses [Less](http://lesscss.org/) 
