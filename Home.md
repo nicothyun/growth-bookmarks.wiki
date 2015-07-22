@@ -22,6 +22,7 @@
 * Outreach 
  * [ContentMarketer.io] (https://medium.com/@skylarrnewman/a-blessing-from-the-content-gods-contentmarketer-io-5bf5d8af9fd9)
  * [Places to start acquiring users] (http://www.growhack.com/2012/11/12/places-to-start-acquiring-users/?utm_content=bufferbaf95&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
+ * [Outreach emails] (http://blog.contentmarketer.io/outreach-emails/)
 
 
 ###Activation 
