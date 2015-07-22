@@ -27,7 +27,7 @@
 
 ###Activation 
 * Social
- * [Twitter Cards](https://dev.twitter.com/cards/overview)`
+ * [Twitter Web Intent](https://dev.twitter.com/web/intents)
 
 ###Behavioural
 * Lead nurturing 
