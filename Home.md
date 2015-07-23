@@ -33,6 +33,7 @@
 * Lead nurturing 
  * [Qualified Lead gen](http://www.brightbull.co.uk/b2b-marketing-needs/qualified-lead-generation)
  * Create compelling content for buyers or leads on each stage of the funnel 
+ * [Automate your Email Marketing with Workflows and Autoresponders](https://www.zoho.com/campaigns/blog/email-marketing-automation.html)
 
 ###Retention
 * 
